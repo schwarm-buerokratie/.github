@@ -66,7 +66,7 @@ Die Schwarm-Bürokratie braucht zwei Gruppen: Menschen, die mitbauen, und Mensch
 - Menschen aus Beratungsstellen, Verbänden und Verwaltung, die Vorgänge fachlich kennen und prüfen wollen,
 - alle, die einen Vorgang gut kennen, weil sie ihn selbst durchlaufen haben.
 
-Fragen, Hinweise und Ideen gerne als Issue in der [Wissensbasis](https://github.com/schwarm-buerokratie/wissensbasis/issues). Wofür wir stehen und wie wir zusammenarbeiten, steht im [Manifest](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/MANIFEST.md), die Einzelheiten in [Konzept](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/KONZEPT.md) und [Roadmap](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/ROADMAP.md).
+Welche Module als Nächstes entstehen, sammeln wir als [Modulwünsche](https://github.com/schwarm-buerokratie/wissensbasis/discussions): eintragen, hochvoten, testen oder als Modulpatin oder Modulpate übernehmen. Wie das abläuft, steht im [Modulweg](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/MODULWEG.md). Fragen, Hinweise und Ideen gerne als Issue in der [Wissensbasis](https://github.com/schwarm-buerokratie/wissensbasis/issues). Wofür wir stehen und wie wir zusammenarbeiten, steht im [Manifest](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/MANIFEST.md), die Einzelheiten in [Konzept](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/KONZEPT.md) und [Roadmap](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/ROADMAP.md).
 
 ## Lizenzen
 
