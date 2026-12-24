@@ -1,16 +1,18 @@
 # Schwarm-Bürokratie
 
-**Schwarmwissen über Verwaltungsvorgänge, offen für alle.**
+**Eine Community pflegt offenes Schwarmwissen und Werkzeuge zu Verwaltungsvorgängen, mit denen KI-Agenten Menschen und Unternehmen sicher durch Anträge und Meldungen begleiten, beginnend mit Elterngeld, Wohngeld und Künstlersozialabgabe.**
 
-Die Schwarm-Bürokratie ist ein offener Ort, an dem eine Community ihr Wissen über Verwaltungsvorgänge zusammenträgt: wer betroffen ist, was zusteht oder zu tun ist, welches Formular wo gilt und auf welcher Rechtsgrundlage. Dazu kommen Werkzeuge wie Rechner, Algorithmen und Plausibilitätsprüfungen. Alles ist so aufbereitet, dass KI-Agenten Menschen und Unternehmen damit verlässlich zuarbeiten können, egal welches Modell und welchen Agenten jemand nutzt.
+Die Schwarm-Bürokratie ist ein offener Ort, an dem eine Community ihr Wissen über Verwaltungsvorgänge zusammenträgt: wer betroffen ist, was zusteht oder zu tun ist, welches Formular wo gilt und auf welcher Rechtsgrundlage. Zum Schwarmwissen gehören auch Werkzeuge wie Rechner, Algorithmen und Plausibilitätsprüfungen. Wissen und Werkzeuge sind für KI-Agenten gebaut, frei zugänglich und mit jedem Modell nutzbar. Damit begleiten Agenten Menschen und Unternehmen sicher durch Anträge und Meldungen.
 
 > **Stand:** Konzeptphase. Eine Förderung beim Prototype Fund ist beantragt. Code gibt es noch nicht, nur das Konzept und erste Tests mit GETTSIM.
 
 ## Das Problem
 
-Bürokratie ist mehr als ein Antrag. Ein landwirtschaftlicher Betrieb dokumentiert für die Agrarförderung, ein Onlineshop meldet seine Verpackungen, junge Eltern beantragen Elterngeld. Das kostet Zeit: Mittelständische Unternehmen stecken rund sieben Prozent ihrer Arbeitszeit in Bürokratie, Solo-Selbstständige fast neun Prozent (KfW 2025). Der Normenkontrollrat beziffert die Kosten auf 64 Milliarden Euro im Jahr.
+Ein landwirtschaftlicher Betrieb dokumentiert für die Agrarförderung, ein Onlineshop meldet seine Verpackungen, junge Eltern beantragen Elterngeld. All das kostet Zeit. Mittelständische Unternehmen stecken rund sieben Prozent ihrer Arbeitszeit in Bürokratie, Solo-Selbstständige fast neun Prozent (KfW 2025). Der Normenkontrollrat beziffert die Kosten auf 64 Milliarden Euro jährlich.
 
-Viel von diesem Aufwand ist Suchen, Verstehen und Ausfüllen. Dabei können KI-Agenten helfen, und viele Menschen nutzen sie dafür schon. Ohne verlässliches, offenes Wissen raten die Agenten aber, und die Fehler landen bei den Menschen.
+Wer diese Zeit immer wieder aufbringt, erlebt den Staat vor allem als Hürde. 79 Prozent halten ihn für überfordert, 2024 waren es 70 Prozent (dbb/forsa 2026). Wo Verwaltung so erlebt wird, fällt es schwer, an einen handlungsfähigen demokratischen Staat zu glauben.
+
+Viel von diesem Aufwand ist Suchen, Verstehen und Ausfüllen. Dabei können KI-Agenten zuarbeiten, die für Menschen recherchieren und Formulare vorbereiten. Jede neunte Person nutzt das im Kontakt mit Behörden schon, weitere 27 Prozent können es sich vorstellen (Bitkom 2026). Ohne geprüftes, offenes Wissen raten die Agenten aber, und Fehler landen bei den Menschen.
 
 ## Unser Ziel
 
@@ -35,9 +37,9 @@ Wir beginnen mit drei Vorgängen für drei Gruppen der Gesellschaft:
 
 | Vorgang | Für wen |
 |---|---|
-| Elterngeld | Familien |
+| Elterngeld | Eltern |
 | Wohngeld | Haushalte mit wenig Einkommen |
-| Künstlersozialabgabe | Unternehmen und Selbstständige, die künstlerische oder publizistische Leistungen einkaufen |
+| Künstlersozialabgabe | Unternehmen, die Kunstschaffende beauftragen |
 
 Erste Tests mit GETTSIM: Ein Musterhaushalt beim Wohngeld stimmt auf den Euro mit dem Rechner des Bauministeriums überein, ein Musterfall beim Elterngeld bis auf wenige Cent mit der gesetzlichen Formel.
 
@@ -52,9 +54,9 @@ Geplanter Förderzeitraum Juni bis November 2027:
 | August 2027 | Formularkatalog für 16 Bundesländer, Wächter für Gesetze und Formulare laufen |
 | September 2027 | Wohngeld, Dienst in der EU, Skill zum Erschließen neuer Felder |
 | Oktober 2027 | Künstlersozialabgabe, Lernschleife und Beitragsweg offen, erste Beiträge von außen |
-| November 2027 | Version 1.0, an echten Fällen geprüft |
+| November 2027 | Version 1.0, an echten Fällen geprüft, fünf Mitwirkende von außen |
 
-Danach wächst der Schwarm und mit ihm das Wissen, Vorgang für Vorgang. Als Nächstes sind das Verpackungsregister für den Onlinehandel und der Kinderzuschlag vorgesehen.
+Danach wächst der Schwarm, und jeder neue Vorgang kommt aus der Community. Von Dezember 2027 bis März 2028 folgen Patenschaften, feste Vereinbarungen mit Fachpartnern, das Verpackungsregister für den Onlinehandel, der Kinderzuschlag und eine dauerhafte Trägerschaft, etwa als gemeinnütziger Verein oder Stiftung.
 
 ## Mitmachen
 
@@ -64,7 +66,7 @@ Die Schwarm-Bürokratie braucht zwei Gruppen: Menschen, die mitbauen, und Mensch
 - Menschen aus Beratungsstellen, Verbänden und Verwaltung, die Vorgänge fachlich kennen und prüfen wollen,
 - alle, die einen Vorgang gut kennen, weil sie ihn selbst durchlaufen haben.
 
-Fragen, Hinweise und Ideen gerne als Issue in der [Wissensbasis](https://github.com/schwarm-buerokratie/wissensbasis/issues).
+Fragen, Hinweise und Ideen gerne als Issue in der [Wissensbasis](https://github.com/schwarm-buerokratie/wissensbasis/issues). Wofür wir stehen und wie wir zusammenarbeiten, steht im [Manifest](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/MANIFEST.md), die Einzelheiten in [Konzept](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/KONZEPT.md) und [Roadmap](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/ROADMAP.md).
 
 ## Lizenzen
 
