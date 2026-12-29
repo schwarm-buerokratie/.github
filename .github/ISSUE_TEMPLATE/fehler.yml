@@ -1,0 +1,45 @@
+name: Fehler im Modul
+description: Ein Ergebnis, eine Regel oder eine Quelle ist falsch.
+title: "[Fehler] "
+labels: ["fehler"]
+body:
+  - type: markdown
+    attributes:
+      value: Bitte keine Namen, Kennnummern oder echten Beträge. Die Meldung ist öffentlich. Bau den Fehler möglichst mit ausgedachten Werten nach.
+  - type: input
+    id: modul
+    attributes:
+      label: Modul
+      placeholder: lohnsteuer-anmeldung
+    validations:
+      required: true
+  - type: textarea
+    id: was
+    attributes:
+      label: Was ist passiert?
+    validations:
+      required: true
+  - type: textarea
+    id: erwartet
+    attributes:
+      label: Was wäre richtig gewesen, und woher weißt du das?
+    validations:
+      required: true
+  - type: textarea
+    id: nachbau
+    attributes:
+      label: Kleinster Fall mit ausgedachten Werten
+    validations:
+      required: true
+  - type: input
+    id: umgebung
+    attributes:
+      label: Umgebung
+      description: Version, Betriebssystem, Agenten-Programm und Modell
+  - type: checkboxes
+    id: geprueft
+    attributes:
+      label: Vor dem Absenden
+      options:
+        - label: Ich habe den Text gelesen. Er enthält keine Personendaten.
+          required: true

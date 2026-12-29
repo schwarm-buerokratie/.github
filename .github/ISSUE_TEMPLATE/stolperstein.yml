@@ -1,0 +1,37 @@
+name: Stolperstein
+description: Etwas hat gehakt oder war unverständlich.
+title: "[Stolperstein] "
+labels: ["stolperstein"]
+body:
+  - type: markdown
+    attributes:
+      value: Bitte keine Namen, Kennnummern oder echten Beträge. Die Meldung ist öffentlich.
+  - type: input
+    id: modul
+    attributes:
+      label: Modul
+      placeholder: lohnsteuer-anmeldung
+    validations:
+      required: true
+  - type: textarea
+    id: was
+    attributes:
+      label: Wo hat es gehakt?
+    validations:
+      required: true
+  - type: textarea
+    id: hilfe
+    attributes:
+      label: Was hätte geholfen?
+  - type: input
+    id: umgebung
+    attributes:
+      label: Umgebung
+      description: Version, Betriebssystem, Agenten-Programm und Modell
+  - type: checkboxes
+    id: geprueft
+    attributes:
+      label: Vor dem Absenden
+      options:
+        - label: Ich habe den Text gelesen. Er enthält keine Personendaten.
+          required: true
