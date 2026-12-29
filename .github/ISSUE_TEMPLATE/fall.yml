@@ -1,0 +1,40 @@
+name: Echten Fall beisteuern
+description: Ergebnis einer Vorjahresprobe oder ein verfremdeter Ablauf. Am einfachsten über den Skill „schwarm“.
+title: "[Fall] "
+labels: ["fall"]
+body:
+  - type: markdown
+    attributes:
+      value: Bitte keine Namen, Kennnummern, genauen Tage oder echten Beträge. Der Beitrag ist öffentlich, dein GitHub-Name steht daneben. Was hier steht, lässt sich nicht vollständig zurückholen.
+  - type: input
+    id: modul
+    attributes:
+      label: Modul
+      placeholder: lohnsteuer-anmeldung
+    validations:
+      required: true
+  - type: textarea
+    id: fall
+    attributes:
+      label: Fall
+      description: Block „schwarm:abdeckung“ (Ergebnis ohne Beträge) oder „schwarm:szenario“ (verfremdeter Ablauf)
+    validations:
+      required: true
+  - type: textarea
+    id: notiz
+    attributes:
+      label: Was ist daran wichtig?
+  - type: input
+    id: umgebung
+    attributes:
+      label: Umgebung
+      description: Version, Betriebssystem, Agenten-Programm und Modell
+  - type: checkboxes
+    id: geprueft
+    attributes:
+      label: Vor dem Absenden
+      options:
+        - label: Ich habe den Text gelesen. Er enthält keine Namen, Kennnummern oder echten Beträge.
+          required: true
+        - label: Der Fall darf im öffentlichen Repository unter CC BY 4.0 stehen.
+          required: true
