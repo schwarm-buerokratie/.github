@@ -2,9 +2,9 @@
 
 **Eine Community pflegt offenes Schwarmwissen und Werkzeuge zu Verwaltungsvorgängen, mit denen KI-Agenten Menschen und Unternehmen sicher durch Anträge und Meldungen begleiten, beginnend mit Elterngeld, Wohngeld und Künstlersozialabgabe.**
 
-Die Schwarm-Bürokratie ist ein offener Ort, an dem eine Community ihr Wissen über Verwaltungsvorgänge zusammenträgt: wer betroffen ist, was zusteht oder zu tun ist, welches Formular wo gilt und auf welcher Rechtsgrundlage. Zum Schwarmwissen gehören auch Werkzeuge wie Rechner, Algorithmen und Plausibilitätsprüfungen. Wissen und Werkzeuge sind für KI-Agenten gebaut, frei zugänglich und mit jedem Modell nutzbar. Damit begleiten Agenten Menschen und Unternehmen sicher durch Anträge und Meldungen.
+Die Schwarm-Bürokratie ist ein offener Ort, an dem eine Community ihr Wissen über Verwaltungsvorgänge zusammenträgt: wer betroffen ist, was zusteht oder zu tun ist, welches Formular wo gilt und auf welcher Rechtsgrundlage. Zum Schwarmwissen gehören auch Werkzeuge wie Rechner, Algorithmen und Plausibilitätsprüfungen. Wissen und Werkzeuge sind für KI-Agenten gebaut, frei zugänglich und nicht an einen Anbieter gebunden. [Welche Sprachmodelle sich eignen](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/MODELLE.md), testen wir. Damit begleiten Agenten Menschen und Unternehmen sicher durch Anträge und Meldungen.
 
-> **Stand:** Konzeptphase. Eine Förderung beim Prototype Fund ist beantragt. Code gibt es noch nicht, nur das Konzept und erste Tests mit GETTSIM.
+> **Stand:** Konzeptphase. Eine Förderung beim Prototype Fund ist beantragt. Ein erstes Modul, die Lohnsteuer-Anmeldung für Geschäftsführer der eigenen GmbH oder UG, gibt es als Testversion. Du kannst es mit deinem eigenen Agenten [ausprobieren](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/INSTALLATION.md).
 
 ## Das Problem
 
@@ -33,7 +33,7 @@ Wir binden vorhandene offene Projekte über Schnittstellen ein, statt sie nachzu
 
 ## Die ersten Vorgänge
 
-Wir beginnen mit drei Vorgängen für drei Gruppen der Gesellschaft:
+An der [Lohnsteuer-Anmeldung](https://github.com/schwarm-buerokratie/wissensbasis/tree/main/module/lohnsteuer-anmeldung) erproben wir gerade Format und Werkzeuge. Geplant sind danach drei Vorgänge für drei Gruppen der Gesellschaft:
 
 | Vorgang | Für wen |
 |---|---|
