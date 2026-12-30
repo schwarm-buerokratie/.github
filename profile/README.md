@@ -4,7 +4,7 @@
 
 Die Schwarm-Bürokratie ist ein offener Ort, an dem eine Community ihr Wissen über Verwaltungsvorgänge zusammenträgt: wer betroffen ist, was zusteht oder zu tun ist, welches Formular wo gilt und auf welcher Rechtsgrundlage. Zum Schwarmwissen gehören auch Werkzeuge wie Rechner, Algorithmen und Plausibilitätsprüfungen. Wissen und Werkzeuge sind für KI-Agenten gebaut, frei zugänglich und nicht an einen Anbieter gebunden. [Welche Sprachmodelle sich eignen](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/MODELLE.md), testen wir. Damit begleiten Agenten Menschen und Unternehmen sicher durch Anträge und Meldungen.
 
-> **Stand:** Konzeptphase. Eine Förderung beim Prototype Fund ist beantragt. Ein erstes Modul, die Lohnsteuer-Anmeldung für Geschäftsführer der eigenen GmbH oder UG, gibt es als Testversion. Du kannst es mit deinem eigenen Agenten [ausprobieren](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/INSTALLATION.md).
+> **Stand:** Konzeptphase. Eine Förderung beim Prototype Fund ist beantragt. Ein erstes Modul, die Lohnsteuer-Anmeldung für Geschäftsführer der eigenen GmbH oder UG, gibt es als Testversion. Es ist vor der eigentlichen Planung entstanden, aus einem echten eigenen Fall: Die Lohnbuchhaltung der eigenen Firma sollte ohne Steuerbüro laufen. So sollen alle Module entstehen, bei jemandem, der den Vorgang selbst erledigen will. Du kannst es mit deinem eigenen Agenten [ausprobieren](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/INSTALLATION.md).
 
 ## Das Problem
 
@@ -67,6 +67,11 @@ Die Schwarm-Bürokratie braucht zwei Gruppen: Menschen, die mitbauen, und Mensch
 - alle, die einen Vorgang gut kennen, weil sie ihn selbst durchlaufen haben.
 
 Welche Module als Nächstes entstehen, sammeln wir als [Modulwünsche](https://github.com/schwarm-buerokratie/wissensbasis/discussions): eintragen, hochvoten, testen oder als Modulpatin oder Modulpate übernehmen. Wie das abläuft, steht im [Modulweg](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/MODULWEG.md). Fragen, Hinweise und Ideen gerne als Issue in der [Wissensbasis](https://github.com/schwarm-buerokratie/wissensbasis/issues). Wofür wir stehen und wie wir zusammenarbeiten, steht im [Manifest](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/MANIFEST.md), die Einzelheiten in [Konzept](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/KONZEPT.md) und [Roadmap](https://github.com/schwarm-buerokratie/wissensbasis/blob/main/ROADMAP.md).
+
+## Die Repositories
+
+- [wissensbasis](https://github.com/schwarm-buerokratie/wissensbasis): Module, Werkzeuge, Konzepte und Entscheidungen. Hier passiert die Arbeit.
+- [.github](https://github.com/schwarm-buerokratie/.github): der Text dieser Startseite und die Vorlagen für Issues, die in allen Repositories gelten. Den Namen gibt GitHub vor.
 
 ## Lizenzen
 
